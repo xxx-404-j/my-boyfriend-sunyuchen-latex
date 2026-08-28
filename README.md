@@ -14,12 +14,21 @@
 | 我的男友孙宇晨 | ![我的男友孙宇晨封面](assets/cover-my-boyfriend.png) |
 | 我的前男友孙宇晨 | ![我的前男友孙宇晨封面](assets/cover-my-ex-boyfriend.png) |
 
+## LaTeX 源码
+
+- [《我的男友孙宇晨》源码](articles/my-boyfriend-sunyuchen.tex)
+- [《我的前男友孙宇晨》源码](articles/my-ex-boyfriend-sunyuchen.tex)
+
+仓库按独立 Markdown 文章、封面素材和 LaTeX 源码整理；本次不附 PDF。可在安装了 CTeX 的 XeLaTeX 环境中编译源码，图片路径按仓库结构已写好。
+
 ## 目录
 
 ```text
 articles/
 ├── my-boyfriend-sunyuchen.md
-└── my-ex-boyfriend-sunyuchen.md
+├── my-boyfriend-sunyuchen.tex
+├── my-ex-boyfriend-sunyuchen.md
+└── my-ex-boyfriend-sunyuchen.tex
 assets/
 ├── cover-my-boyfriend.png
 └── cover-my-ex-boyfriend.png
